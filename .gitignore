@@ -1,0 +1,8 @@
+# Binaries
+/Jobq
+*.exe
+*.test
+*.out
+
+# Env
+.env
